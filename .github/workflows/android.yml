@@ -37,7 +37,7 @@ jobs:
 
       - name: Extract project
         run: |
-          mkdir source
+          mkdir -p source
           unzip -q SmartACRemote-cloud-build.zip -d source
           test -d source/SmartACRemote
 
